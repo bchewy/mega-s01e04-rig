@@ -1,8 +1,9 @@
 ---
 plan: morning-digest
-status: ready
+status: done
 owner: rook
 opened: 2026-10-29
+closed: 2026-12-25
 ---
 
 # Morning digest
@@ -77,3 +78,17 @@ page again with `LANE_MARKER` unset (the banner reads "no marker set") and uploa
 link. Move this plan to `docs/plans/done/` with its issue list.
 
 Done when: the preview link no longer shows the lane marker.
+
+## Issues
+
+| # | Issue | Blocked by | Worker | Closed |
+|---|-------|-----------|--------|--------|
+| 1 | [Read a nightly run log into job rows](https://github.com/bchewy/mega-s01e04-rig/issues/1) | — | codex · gpt-6 · inherited | 2026-12-25 |
+| 2 | [Render the morning digest at GET /digest/:night](https://github.com/bchewy/mega-s01e04-rig/issues/2) | #1 (types only) | codex · gpt-6 · inherited | 2026-12-25 |
+| 3 | [Serve matching rows at GET /api/digest/:night](https://github.com/bchewy/mega-s01e04-rig/issues/3) | #1 (types only) | codex · gpt-6 · inherited | 2026-12-25 |
+| 4 | [Link the status board to each digest with run counts](https://github.com/bchewy/mega-s01e04-rig/issues/4) | #1 (types only) | codex · gpt-6 · inherited | 2026-12-25 |
+| 5 | [Test the HTML and JSON digest routes](https://github.com/bchewy/mega-s01e04-rig/issues/5) | #1 (types only) | codex · gpt-6 · inherited | 2026-12-25 |
+| 6 | [Send the reviewer a public HTML preview](https://github.com/bchewy/mega-s01e04-rig/issues/6) | #1, #2, #3, #4, #5 | codex · gpt-6 · inherited | 2026-12-25 |
+| 7 | [Remove the lane marker and archive the plan after review](https://github.com/bchewy/mega-s01e04-rig/issues/7) | #6 and reviewer response | codex · gpt-6 · inherited | 2026-12-25 |
+
+We reopened #6 because the reviewer required it to stay open until they read the preview.
